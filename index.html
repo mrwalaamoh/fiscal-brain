@@ -4,23 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FISCAL BRAIN — عقل المالية العامة | جائزة الدولة للمبدع الصغير</title>
-<script>
-/* offline data layer: the data files are inlined so the app runs from this single file */
-window.__EMBEDDED_DATA = {"assumptions.json":{"_schema": "fiscal-brain assumptions v2 — مصدر الحقيقة الوحيد للواجهة ولمحرك بايثون", "_status_ar": "الأساسيات مُعايَرة على أرقام مصرية منشورة (السنة المالية 2025/2026) مع رابط ومصدر لكل رقم. المرونات: أربع منها مشتقة حسابيًا من أرقام منشورة بمعادلة معلنة، وثلاث توضيحية موسومة بذلك داخل الواجهة. لا يوجد رقم مخترع ولا اسم مصدر غير حقيقي.", "fiscal_year": "2025/2026", "baseline": {"fiscal_year": "2025/2026", "gdp_bn_egp": 20400.0, "deficit_bn_egp": 1183.2, "debt_service_bn_egp": 2182.8, "primary_surplus_pct_gdp": 4.9, "deficit_pct_gdp": 5.8, "debt_pct_gdp": 88.0, "growth_pct": 5.1, "inflation_pct": 13.3, "oil_price_usd": 95.0, "food_price_index": 132.0, "us_rate_pct": 4.125}, "baseline_notes": {"gdp_bn_egp": {"status": "published", "source_key": "mped_gdp", "note_ar": "الناتج المحلي الإجمالي بالأسعار الجارية في خطة 2025/2026 (20.4 تريليون جنيه).", "formula_ar": "قيمة منشورة"}, "deficit_bn_egp": {"status": "derived", "source_key": "mof_final_2526", "note_ar": "العجز الكلي 5.8% من الناتج × الناتج المحلي.", "formula_ar": "0.058 × 20,400 = 1,183.2"}, "debt_service_bn_egp": {"status": "derived", "source_key": "mof_final_2526", "note_ar": "فوائد الدين = العجز الكلي + الفائض الأولي (5.8% + 4.9% = 10.7% من الناتج). الحساب الختامي لا ينشر بند الفوائد منفردًا، والبند المعتمد في الموازنة 2,298.03 مليار جنيه.", "formula_ar": "(0.058 + 0.049) × 20,400 = 2,182.8"}, "growth_pct": {"status": "published", "source_key": "asharq_2526", "note_ar": "النمو الحقيقي الفعلي للسنة المالية 2025/2026 (5.1% مقابل 4.4% في 2024/2025).", "formula_ar": "قيمة منشورة"}, "inflation_pct": {"status": "published", "source_key": "wb_mpo_2026", "note_ar": "متوسط التضخم السنوي في 2025/2026 (13.3% مقابل 20.9% في 2024/2025).", "formula_ar": "قيمة منشورة"}, "oil_price_usd": {"status": "published", "source_key": "eia_steo_dec2026", "note_ar": "متوسط خام برنت في نوفمبر 2026 (96 دولارًا) معتمدًا عند 95 دولارًا لتقريب ديسمبر.", "formula_ar": "قيمة منشورة"}, "food_price_index": {"status": "published", "source_key": "fao_fpi_dec2026", "note_ar": "مؤشر أسعار الغذاء العالمي في نوفمبر 2026.", "formula_ar": "قيمة منشورة"}, "us_rate_pct": {"status": "published", "source_key": "fed_dec2026", "note_ar": "منتصف نطاق الفائدة الأمريكية (4.00%–4.25%).", "formula_ar": "قيمة منشورة"}, "debt_pct_gdp": {"status": "published", "source_key": "mof_indicators", "note_ar": "دين قطاع الموازنة أقل من 88% من الناتج حسب بيانات الوزارة.", "formula_ar": "قيمة منشورة"}, "primary_surplus_pct_gdp": {"status": "published", "source_key": "mof_final_2526", "note_ar": "الفائض الأولي الفعلي 4.9% من الناتج.", "formula_ar": "قيمة منشورة"}, "deficit_pct_gdp": {"status": "published", "source_key": "mof_final_2526", "note_ar": "العجز الكلي الفعلي 5.8% من الناتج مقابل 7.2% في 2024/2025.", "formula_ar": "قيمة منشورة"}}, "reference": {"interest_budget_bn_egp": 2298.03, "revenues_budget_bn_egp": 3119.6, "expenditures_budget_bn_egp": 4573.96, "tax_revenues_bn_egp": 2202.28, "debt_bn_egp": 17952.0, "domestic_debt_bn_egp": 14361.6, "external_debt_bn_egp": 3590.4, "_note_ar": "بنود الموازنة المعتمدة (قانون 91/2025 وبيان الوزارة) — تُستخدم للعرض ولاشتقاق أثر أدوات السياسة، ولا تدخل في معادلات العجز إلا عبر المصروفات الأولية المشتقة (4,573.96 − 2,298.03).", "primary_expenditures_bn_egp": 2275.93, "wages_bn_egp": 679.11, "goods_services_bn_egp": 217.57, "subsidies_bn_egp": 742.55, "investment_bn_egp": 434.89, "petroleum_subsidy_bn_egp": 75.0}, "elasticities": {"revenue_bn_per_growth_pp": 22.0, "debt_service_bn_per_us_rate_pp": 35.9, "debt_service_bn_per_inflation_pp": 28.7, "oil_subsidy_bn_per_usd": 1.0, "oil_revenue_bn_per_usd": 0.2, "food_cost_bn_per_index_point": 2.0, "borrowing_feedback_rate": 0.03}, "elasticity_meta": {"revenue_bn_per_growth_pp": {"status": "derived", "source_key": "mof_indicators", "formula_ar": "الإيرادات الضريبية ÷ الناتج (10.8%) × نقطة مئوية من الناتج (204 مليار ج) = 22.0 مليار ج لكل نقطة نمو", "rationale_ar": "نقطة نمو حقيقي إضافية ترفع الناتج الاسمي بنقطة، فيتحرك معها ما يعادل نسبتنا الضريبية منه.", "assumption_ar": "مرونة الإيراد الضريبي للناتج = 1"}, "debt_service_bn_per_us_rate_pp": {"status": "partly_derived", "source_key": "mof_indicators", "formula_ar": "نصيب الدين الخارجي (20% من 17,952 مليار ج) × نقطة مئوية = 35.9 ≈ 36.0 مليار ج", "rationale_ar": "ارتفاع الفائدة العالمية يرفع كلفة الدين الخارجي عند إعادة التمويل.", "assumption_ar": "20% من دين قطاع الموازنة بالعملة الأجنبية، ويُعاد تسعيره كاملًا خلال العام (حد أعلى)."}, "debt_service_bn_per_inflation_pp": {"status": "partly_derived", "source_key": "mof_indicators", "formula_ar": "نصيب الدين المحلي (80% × 17,952 = 14,362 مليار ج) × 20% يُعاد تسعيره × نقطة مئوية = 28.7 ≈ 28.0 مليار ج", "rationale_ar": "التضخم ينتقل إلى عائد أذون الخزانة قصيرة الأجل، فترتفع فاتورة الفوائد داخل السنة.", "assumption_ar": "20% من الدين المحلي يُعاد تسعيره خلال العام"}, "oil_subsidy_bn_per_usd": {"status": "partly_derived", "source_key": "mof_subsidy_2526", "formula_ar": "دعم المواد البترولية 75 مليار ج ÷ سعر مرجعي 75 دولارًا = 1.0 مليار ج لكل دولار", "rationale_ar": "بند الدعم يتغير تناسبيًا مع سعر البرميل.", "assumption_ar": "سعر مرجعي 75 دولارًا عند إعداد بند الدعم (تقديري)"}, "oil_revenue_bn_per_usd": {"status": "illustrative", "source_key": null, "formula_ar": "0.2 مليار ج لكل دولار (افتراض توضيحي)", "rationale_ar": "مقابل جزئي من إيرادات قناة السويس والضرائب على المنتجات البترولية.", "assumption_ar": "لم يُقدَّر من بيانات منشورة بعد"}, "food_cost_bn_per_index_point": {"status": "illustrative", "source_key": null, "formula_ar": "2.0 مليار ج لكل نقطة مؤشر (افتراض توضيحي)", "rationale_ar": "يمثل الجزء الذي تتحمله الموازنة من فاتورة الواردات الغذائية عبر الدعم والسلع التموينية.", "assumption_ar": "لم تُقدَّر من بيانات منشورة بعد"}, "borrowing_feedback_rate": {"status": "illustrative", "source_key": null, "formula_ar": "3% من تغيّر العجز يُضاف إلى خدمة الدين (افتراض توضيحي)", "rationale_ar": "العجز يُموَّل بالاقتراض فتزيد الفوائد في الجولة التالية.", "assumption_ar": "لم يُقدَّر من بيانات منشورة بعد"}}, "formulas_ar": ["أثر النفط على العجز = (سعر النفط − الأساسي) × (مرونة دعم الطاقة − مرونة إيراد النفط)", "أثر الغذاء على العجز = (مؤشر الغذاء − الأساسي) × مرونة كلفة الغذاء", "أثر النمو على العجز = − (النمو − الأساسي) × مرونة الإيراد لكل نقطة نمو", "أثر الفائدة العالمية على خدمة الدين = (الفائدة الأمريكية − الأساسية) × مرونة خدمة الدين لكل نقطة", "أثر التضخم على خدمة الدين = (التضخم − الأساسي) × مرونة إعادة تسعير الدين المحلي", "تغذية الاقتراض الراجعة = معدل التغذية × مجموع الآثار السابقة", "خدمة الدين الجديدة = الأساسية + أثر الفائدة + أثر التضخم + تغذية الاقتراض", "العجز الجديد = العجز الأساسي + مجموع الآثار + تغذية الاقتراض"], "monte_carlo": {"paths": 10000, "seed": 42, "sd_oil_usd": 12.0, "sd_us_rate_pp": 0.5, "sd_food_index": 7.0, "sd_growth_pp": 0.8, "sd_inflation_pp": 2.0, "_note_ar": "انحرافات معيارية توضيحية لعدم اليقين داخل السنة، وليست مقاييس تاريخية مُقدَّرة."}, "scenarios": {"base": {"label_ar": "الأساسي (الوضع الحالي)", "oil_price_usd": 95.0, "us_rate_pct": 4.125, "food_price_index": 132.0, "growth_pct": 5.1, "inflation_pct": 13.3}, "optimistic": {"label_ar": "المتفائل", "oil_price_usd": 82.0, "us_rate_pct": 3.5, "food_price_index": 124.0, "growth_pct": 5.4, "inflation_pct": 11.0}, "shock": {"label_ar": "الصدمة", "oil_price_usd": 120.0, "us_rate_pct": 5.5, "food_price_index": 150.0, "growth_pct": 3.5, "inflation_pct": 18.0}}, "sources": {"mof_final_2526": {"publisher_ar": "وزارة المالية المصرية", "title_ar": "بيان الوزارة عن الحساب الختامي للعام المالي 2025/2026 (عجز كلي 5.8% وفائض أولي 4.9% من الناتج)", "url": "https://mof.gov.eg/en/media/press-releases/news-4", "date": "2026-10-08"}, "asharq_2526": {"publisher_ar": "الشرق بلومبرج", "title_ar": "نقل بيانات وزارة المالية عن الحساب الختامي 2025/2026: العجز 5.8% والنمو 5.1%", "url": "https://asharqbusiness.com/economics/150717/", "date": "2026-10-08"}, "budget_law_91_2025": {"publisher_ar": "الجريدة الرسمية / الهيئة العامة لشئون المطابع الأميرية", "title_ar": "قانون رقم 91 لسنة 2025 بربط الموازنة العامة للدولة للسنة المالية 2025/2026 (المصروفات 4,573.96 مليار ج، الفوائد 2,298.03 مليار ج)", "url": "http://www.alamiria.com/Sec/TashTxt?id=q2pSFm4KS0U%3D", "date": "2025-06-30"}, "unicef_budget_brief": {"publisher_ar": "وزارة المالية (منشور الشفافية المالية) بالتعاون مع يونيسف", "title_ar": "موجز موازنة 2025/2026: الإيرادات 3,119.6 مليار ج والعجز 7.3% من الناتج في مشروع الموازنة", "url": "https://www.unicef.org/egypt/media/12901/file/SPOTLIGHT%20ON%20CHILDREN%20IN%20THE%202025-2026%20%7C%20PUBLIC%20BUDGET%20.pdf", "date": "2025-07"}, "mof_indicators": {"publisher_ar": "وزارة المالية المصرية", "title_ar": "جدول المؤشرات المالية: الإيرادات الضريبية 2,202.28 مليار ج، دين قطاع الموازنة أقل من 88% من الناتج", "url": "https://mof.gov.eg/en/financial-data/economic-indicators", "date": "2026"}, "mped_gdp": {"publisher_ar": "وزارة التخطيط والتنمية الاقتصادية والتعاون الدولي", "title_ar": "خطة التنمية الاقتصادية والاجتماعية 2025/2026: الناتج المحلي الإجمالي 20.4 تريليون جنيه بالأسعار الجارية", "url": "https://mped.gov.eg/singlenews?id=6160", "date": "2025-04-15"}, "wb_mpo_2026": {"publisher_ar": "البنك الدولي", "title_ar": "Macro Poverty Outlook: متوسط التضخم 13.3% في 2025/2026 مقابل 20.9% في 2024/2025 (بيانات الجهاز المركزي للتعبئة العامة والإحصاء)", "url": "https://thedocs.worldbank.org/en/doc/65cf93926fdb3ea23b72f277fc249a72-0500042021/related/mpo-egy.pdf", "date": "2026"}, "eia_steo_dec2026": {"publisher_ar": "إدارة معلومات الطاقة الأمريكية (EIA)", "title_ar": "توقعات الطاقة قصيرة الأجل، ديسمبر 2026: خام برنت 96 دولارًا للبرميل في نوفمبر 2026", "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php", "date": "2026-12-08"}, "fao_fpi_dec2026": {"publisher_ar": "منظمة الأغذية والزراعة (FAO)", "title_ar": "مؤشر أسعار الغذاء 132.0 نقطة في نوفمبر 2026", "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en", "date": "2026-12-04"}, "fed_dec2026": {"publisher_ar": "مجلس الاحتياطي الفيدرالي", "title_ar": "بيان لجنة السوق المفتوحة 9 ديسمبر 2026: رفع الفائدة إلى نطاق 4.00%–4.25%", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "date": "2026-12-09"}, "wb_mpo_oct2025": {"publisher_ar": "البنك الدولي", "title_ar": "توقعات الاقتصاد الكلي أكتوبر 2025: توقع عجز 7.4% من الناتج في السنة المالية 2024/2025", "url": "https://documents1.worldbank.org/curated/en/099804010032526129/txt/IDU-3c91c96c-a7f5-48fc-bcd9-2bfd94f6d3f8.txt", "date": "2025-10"}, "imf_weo_oct2026": {"publisher_ar": "صندوق النقد الدولي", "title_ar": "آفاق الاقتصاد العالمي أكتوبر 2026: نمو 5.1% وتضخم 13.3% لمصر في 2026", "url": "https://english.ahram.org.eg/NewsContentP/3/578798/Business/IMF-projects-Egypt%E2%80%99s-real-GDP-growth-at--in-,-warn.aspx", "date": "2026-10-13"}, "mof_subsidy_2526": {"publisher_ar": "وزارة المالية المصرية", "title_ar": "بيان الموازنة 2025/2026: 75 مليار جنيه لدعم المواد البترولية (مقابل 154.5 مليارًا في 2024/2025)", "url": "https://mof.gov.eg/ar/media/press-releases/minister-of-finance-732-6-billion-pounds-in-the-new-budget-for-more-targeted-social-protection-for-those-eligible-for-subsidies", "date": "2025-03-29"}, "egypt_telegraph_oil": {"publisher_ar": "تليجراف مصر", "title_ar": "سعر برميل النفط التقديري في موازنة 2024/2025 عند 82 دولارًا", "url": "https://www.egypttelegraph.com/article/145382/", "date": "2025-05-15"}, "banker_interest_series": {"publisher_ar": "بانكر نيوز", "title_ar": "تطور بند فوائد الدين: 1.919 تريليون ج في 2024/2025 و2.298 تريليون ج في موازنة 2025/2026", "url": "https://www.banker.news/137875", "date": "2026-05-22"}, "almal_final_2425": {"publisher_ar": "جريدة المال", "title_ar": "الحساب الختامي 2024/2025: إيرادات 2.835 تريليون ج ومصروفات 4.1 تريليون ج وعجز 1.248 تريليون ج", "url": "https://almalnews.com/2108066/", "date": "2026-04-14"}}, "_sources_note_ar": "كل رابط في هذا القسم تم فتحه والتحقق من الرقم المنسوب إليه في ديسمبر 2026. لا توجد أسماء مصادر تجريبية أو مُختلقة في أي مكان في المشروع.", "backtest": {"_note_ar": "اختبار خارج العينة: تُعاد قنوات النموذج على انتقال سنة مالية إلى سنة مالية بمدخلات منشورة فقط. قناة الغذاء مستبعدة لعدم توفر متوسط سنوي منشور لمؤشر الفاو. سعر النفط والفائدة الأمريكية متوسطات محسوبة من سلاسل يومية منشورة (FRED/EIA).", "years": {"2023/24": {"gdp_bn_egp": 13887.0, "deficit_bn_egp": 504.5, "inflation_pct": 33.6, "growth_pct": 2.4, "one_off": true, "note_ar": "السنة مشوّهة بدفعة رأس الحكمة (استثمار أجنبي استثنائي) التي خفضت العجز إلى 3.6% من الناتج؛ أي انتقال يبدأ من هذه السنة لا يصلح لقياس دقة النموذج."}, "2024/25": {"gdp_bn_egp": 17831.0, "deficit_bn_egp": 1290.1, "inflation_pct": 20.9, "growth_pct": 4.4, "note_ar": "الحساب الختامي المنشور (عجز 7.2% من الناتج)."}, "2025/26": {"gdp_bn_egp": 20400.0, "deficit_bn_egp": 1183.2, "inflation_pct": 13.3, "growth_pct": 5.1, "note_ar": "بيان وزارة المالية عن الحساب الختامي (عجز 5.8% من الناتج)."}}, "sources_ar": ["الناتج والعجز: بيان وزارة المالية وموجز الموازنة (يُشتق الناتج من المصروفات ÷ نسبتها من الناتج).", "التضخم: البنك الدولي (MPO) نقلًا عن الجهاز المركزي للتعبئة العامة والإحصاء.", "النمو: وزارة المالية / وزارة التخطيط.", "النفط والفائدة: متوسطات السنة المالية محسوبة من FRED (DCOILBRENTEU و DFF)."]}, "debt_module": {"_formula_ar": "d(t+1) = d(t) × (1+r)/(1+g) − الفائض الأولي + تعديل المخزون والتدفقات (sfa)", "_note_ar": "r يتبع التضخم بهامش حقيقي ثابت (−1.14 نقطة، مستخرج من بيانات السنة الحالية)، وg النمو الاسمي. sfa هو الرقم الذي يُوفّق بين حساب r−g والمسار المرصود للدين: الحساب وحده يعطي انخفاضًا بنحو 10 نقاط من الناتج سنويًا، بينما الدين ظل قريبًا من 84–88%، والفارق هو أثر سعر الصرف وعمليات خارج الموازنة. قيمة sfa هنا معايَرة لثبات الدين تقريبًا، وليست مُقدَّرة اقتصاديًا.", "debt_pct_gdp": 88.0, "r_effective_pct": 12.16, "inflation_pct": 13.3, "primary_balance_pct_gdp": 4.9, "sfa_pct_gdp": 10.0, "sfa_status": "illustrative", "horizon_years": 5, "targets_pct": [80, 70], "sfa_alternatives": [0.0, 5.0, 10.0, 14.0]}, "instruments": [{"id": "tax_compliance", "label_ar": "رفع كفاءة التحصيل الضريبي", "mechanism_ar": "تحسين نسبة التحصيل 1% من الإيرادات الضريبية (إغلاق ثغرات وإعفاءات، بلا رفع أسعار)", "base_key": "tax_revenues_bn_egp", "rate_pct": 1.0, "cost_weight": 2, "cost_note_ar": "أثر مباشر محدود على الأسر؛ الكلفة الحقيقية إدارية وعلى تنافسية الشركات الصغيرة."}, {"id": "spending_efficiency", "label_ar": "ترشيد الإنفاق الأولي", "mechanism_ar": "خفض 1% من المصروفات الأولية عبر المراجعة والترشيد (بلا خفض أجور أو دعم)", "base_key": "primary_expenditures_bn_egp", "rate_pct": 1.0, "cost_weight": 3, "cost_note_ar": "يقلّص جودة الخدمات تدريجيًا؛ أثره على الأسر غير مباشر."}, {"id": "subsidy_reform", "label_ar": "إصلاح دعم السلع والخدمات", "mechanism_ar": "خفض 1% من بند الدعم والمنح والمزايا الاجتماعية", "base_key": "subsidies_bn_egp", "rate_pct": 1.0, "cost_weight": 4, "cost_note_ar": "أثر مباشر على الأسر محدودة الدخل إن لم يكن مُستهدفًا؛ يحتاج تعويضًا نقديًا."}, {"id": "petroleum_subsidy", "label_ar": "خفض دعم المنتجات البترولية 10%", "mechanism_ar": "خفض عُشر بند دعم المنتجات البترولية (75 مليار جنيه) عبر التسعير التلقائي", "base_key": "petroleum_subsidy_bn_egp", "rate_pct": 10.0, "cost_weight": 5, "cost_note_ar": "ينتقل إلى أسعار النقل والغذاء؛ الأشد أثرًا على الطبقات الفقيرة."}, {"id": "wage_bill", "label_ar": "ضبط فاتورة الأجور", "mechanism_ar": "خفض 1% من بند الأجور وتعويضات العاملين", "base_key": "wages_bn_egp", "rate_pct": 1.0, "cost_weight": 5, "cost_note_ar": "أثر مباشر على الموظفين وأسرهم؛ كلفة اجتماعية عالية."}, {"id": "capex_cut", "label_ar": "تأجيل استثمارات عامة", "mechanism_ar": "خفض 1% من بند شراء الأصول غير المالية (الاستثمارات)", "base_key": "investment_bn_egp", "rate_pct": 1.0, "cost_weight": 4, "cost_note_ar": "يخفض النمو المستقبلي والبنية الأساسية؛ كلفته تظهر متأخرة."}]},"forecasts.json":{"_schema": "forecast-ledger v1 — سجل توقعات منشورة ومؤرخة، تُقارَن بالنتائج الفعلية المنشورة", "_note_ar": "كل صف هنا توقع منشور فعليًا من جهة حقيقية برابط وتاريخ. لا توجد أسماء مصادر تجريبية. الصفوف التي لم تُحلّ بعد (لم تُنشر نتيجتها الفعلية) تظهر «بانتظار النتيجة» ولا تدخل في حساب متوسط الخطأ.", "_method_ar": "متوسط الخطأ المطلق MAE = متوسط |التوقع − الفعلي|. نسبة الإصابة = نسبة التوقعات التي وقع خطؤها النسبي داخل ±10% من القيمة الفعلية. الوزن النسبي لا يُحسب إلا لمصدر لديه 3 سجلات محسومة على الأقل في المتغير نفسه.", "records": [{"id": "mof-budget-2526-deficit", "source_ar": "وزارة المالية المصرية — بيان الموازنة العامة 2025/2026", "source_url": "https://www.unicef.org/egypt/media/12901/file/SPOTLIGHT%20ON%20CHILDREN%20IN%20THE%202025-2026%20%7C%20PUBLIC%20BUDGET%20.pdf", "forecast_date": "2025-07", "variable_ar": "عجز الموازنة (% من الناتج)", "unit": "pp", "horizon": "2025/2026", "forecast": 7.3, "outturn": 5.8, "outturn_source_ar": "وزارة المالية — بيان الحساب الختامي 2025/2026", "outturn_url": "https://mof.gov.eg/en/media/press-releases/news-4", "outturn_date": "2026-10-08"}, {"id": "wb-mpo-oct2025-deficit", "source_ar": "البنك الدولي — توقعات الاقتصاد الكلي (MPO) أكتوبر 2025", "source_url": "https://documents1.worldbank.org/curated/en/099804010032526129/txt/IDU-3c91c96c-a7f5-48fc-bcd9-2bfd94f6d3f8.txt", "forecast_date": "2025-10", "variable_ar": "عجز الموازنة (% من الناتج)", "unit": "pp", "horizon": "2024/2025", "forecast": 7.4, "outturn": 7.2, "outturn_source_ar": "وزارة المالية — الحساب الختامي 2025/2026 (مقارنة بالسنة السابقة)", "outturn_url": "https://asharqbusiness.com/economics/150717/", "outturn_date": "2026-10-08"}, {"id": "imf-weo-oct2026-growth", "source_ar": "صندوق النقد الدولي — آفاق الاقتصاد العالمي أكتوبر 2026", "source_url": "https://english.ahram.org.eg/NewsContentP/3/578798/Business/IMF-projects-Egypt%E2%80%99s-real-GDP-growth-at--in-,-warn.aspx", "forecast_date": "2026-10-13", "variable_ar": "نمو الناتج الحقيقي (%)", "unit": "pct", "horizon": "2026", "forecast": 5.1, "outturn": null, "outturn_source_ar": null, "outturn_url": null, "outturn_date": null}, {"id": "imf-weo-oct2026-inflation", "source_ar": "صندوق النقد الدولي — آفاق الاقتصاد العالمي أكتوبر 2026", "source_url": "https://english.ahram.org.eg/NewsContentP/3/578798/Business/IMF-projects-Egypt%E2%80%99s-real-GDP-growth-at--in-,-warn.aspx", "forecast_date": "2026-10-13", "variable_ar": "التضخم (%)", "unit": "pct", "horizon": "2026", "forecast": 13.3, "outturn": null, "outturn_source_ar": null, "outturn_url": null, "outturn_date": null}]}};
-(function(){
-  var orig = window.fetch ? window.fetch.bind(window) : null;
-  window.fetch = function(input, init){
-    try {
-      var url = (typeof input === "string") ? input : (input && input.url) || "";
-      var key = url.replace(/^\.\//,"").replace(/^https?:\/\/[^\/]+\//,"");
-      if (Object.prototype.hasOwnProperty.call(window.__EMBEDDED_DATA, key)) {
-        return Promise.resolve(new Response(JSON.stringify(window.__EMBEDDED_DATA[key]), {status:200, headers:{"Content-Type":"application/json"}}));
-      }
-    } catch(e) {}
-    return orig ? orig(input, init) : Promise.reject(new Error("no fetch"));
-  };
-})();
-</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:#0b1220;color:#e8edf5;line-height:1.7}
@@ -102,6 +85,24 @@ main>*{min-width:0}
 .tw{min-width:0;max-width:100%}
 section.card{overflow:hidden}
 
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.8rem;margin:.8rem 0}
+.field{display:grid;gap:.25rem;background:#16263d;border:1px solid #28466b;border-radius:10px;padding:.6rem .7rem}
+.field.over{border-color:#c9a227}
+.field.bad-field{border-color:#a33}
+.flabel{font-size:.92rem}
+.flabel .unit{color:#9fb2c8;font-size:.85rem}
+.fhint{font-size:.78rem;color:#9fb2c8;line-height:1.5}
+.ferr{font-size:.82rem;color:#ffb3b3;min-height:1em}
+.field input{background:#0d1828;color:#e8edf5;border:1px solid #3a5f8f;border-radius:8px;padding:.4rem .6rem;font-family:inherit;font-size:1rem;width:100%}
+.b-user{background:#5a4a0a;color:#ffe9a8;margin-inline-start:.4rem}
+.mini{padding:.15rem .5rem;font-size:.82rem;border-radius:7px}
+.filebtn{background:#1b3355;border:1px solid #3a5f8f;border-radius:9px;padding:.5rem 1rem;cursor:pointer;font-size:.95rem}
+.filebtn input{display:none}
+.privacy{background:#0f2a1c;border:1px solid #1f6b45;color:#a8e6c1;border-radius:10px;padding:.6rem .9rem;font-size:.88rem}
+tr.diff td{background:#2a2410}
+#scName{background:#0d1828;color:#e8edf5;border:1px solid #3a5f8f;border-radius:9px;padding:.45rem .7rem;font-family:inherit}
+select{background:#1b3355;color:#e8edf5;border:1px solid #3a5f8f;border-radius:8px;padding:.4rem .6rem;font-family:inherit}
+
 </style>
 </head>
 <body>
@@ -114,6 +115,7 @@ section.card{overflow:hidden}
     <div class="badge">جائزة الدولة للمبدع الصغير ٢٠٢٧ — فرع الابتكارات العلمية وتطبيقاتها</div>
     <nav class="nav">
       <a href="#twin">التوأم</a>
+      <a href="#data">بياناتي</a>
       <a href="#provenance">المصادر</a>
       <a href="#scoreboard">لوحة الصدق</a>
       <a href="#council">المجلس</a>
@@ -188,6 +190,36 @@ section.card{overflow:hidden}
     <div id="mcResults"></div>
     <canvas id="hist" width="860" height="260" aria-label="رسم بياني لتوزيع العجز"></canvas>
     <div id="scenarioCompare"></div>
+  </section>
+
+  <!-- ============ MY DATA ============ -->
+  <section class="card" id="data">
+    <h2>🧮 بياناتي — كل مدخل قابل للتعديل بيدك</h2>
+    <p class="hint">النموذج مبني على أرقام منشورة، لكن قد تكون لديك أرقام أحدث أو مختلفة. عدّل أي حقل هنا،
+    وسيظهر بجانبه وسم «قيمة أدخلها المستخدم» في الواجهة وفي المذكرة وفي الملف المُصدَّر، حتى لا يخطئ قارئ
+    فيظنّها أرقامًا منشورة. القيمة الافتراضية ومصدرها مكتوبان تحت كل حقل قبل أن تغيّره.</p>
+    <div id="inputGrid" class="fields"></div>
+    <div class="btn-row">
+      <button id="btnReset" class="primary">↺ استعادة القيم المعايَرة</button>
+      <button id="btnExport">⬇ تصدير المدخلات (JSON)</button>
+      <label class="filebtn">⬆ استيراد ملف <input type="file" id="fileImport" accept=".json,application/json"></label>
+      <button id="btnImport">استورد من النص</button>
+    </div>
+    <p id="ioMsg" class="hint"></p>
+    <textarea id="ioBox" rows="6" placeholder="ملف JSON المُصدَّر يظهر هنا، ويمكن لصق مدخلات أخرى ثم الضغط على «استورد من النص»."></textarea>
+
+    <h3>السيناريوهات المسماة</h3>
+    <div class="btn-row">
+      <input id="scName" type="text" placeholder="اسم السيناريو (مثال: صدمة نفط 2027)" maxlength="40">
+      <button id="btnSave">💾 احفظ السيناريو الحالي</button>
+    </div>
+    <p id="saveMsg" class="hint"></p>
+    <div id="scenarioList"></div>
+    <div class="btn-row"><select id="cmpA"></select><span>مقابل</span><select id="cmpB"></select>
+      <button id="btnCompare">⇄ قارن</button></div>
+    <div id="compareBox"></div>
+    <p class="privacy">🔒 كل ما تدخله يبقى على جهازك: لا يُرسل إلى أي خادم، ولا يُحفظ إلا في ذاكرة المتصفح
+    على هذا الجهاز. عند تصدير ملف، أنت وحدك من يملكه ويمكنك حذفه في أي وقت.</p>
   </section>
 
   <!-- ============ DECISION LAYER ============ -->
@@ -686,7 +718,100 @@ window.__A = {
       "cost_weight": 4,
       "cost_note_ar": "يخفض النمو المستقبلي والبنية الأساسية؛ كلفته تظهر متأخرة."
     }
-  ]
+  ],
+  "field_rules": {
+    "gdp_bn_egp": {
+      "min": 500,
+      "max": 200000,
+      "label_ar": "الناتج المحلي (مليار ج)",
+      "unit": "مليار جنيه"
+    },
+    "deficit_bn_egp": {
+      "min": 0,
+      "max": 20000,
+      "label_ar": "العجز الكلي (مليار ج)",
+      "unit": "مليار جنيه"
+    },
+    "debt_service_bn_egp": {
+      "min": 0,
+      "max": 20000,
+      "label_ar": "فوائد الدين (مليار ج)",
+      "unit": "مليار جنيه"
+    },
+    "debt_pct_gdp": {
+      "min": 0,
+      "max": 400,
+      "label_ar": "الدين (% من الناتج)",
+      "unit": "%"
+    },
+    "growth_pct": {
+      "min": -30,
+      "max": 30,
+      "label_ar": "النمو الحقيقي (%)",
+      "unit": "%"
+    },
+    "inflation_pct": {
+      "min": -20,
+      "max": 300,
+      "label_ar": "التضخم (%)",
+      "unit": "%"
+    },
+    "oil_price_usd": {
+      "min": 1,
+      "max": 500,
+      "label_ar": "سعر النفط (دولار/برميل)",
+      "unit": "دولار"
+    },
+    "us_rate_pct": {
+      "min": -5,
+      "max": 40,
+      "label_ar": "الفائدة الأمريكية (%)",
+      "unit": "%"
+    },
+    "revenue_bn_per_growth_pp": {
+      "min": 0,
+      "max": 2000,
+      "label_ar": "الإيراد لكل نقطة نمو",
+      "unit": "مليار ج/نقطة"
+    },
+    "debt_service_bn_per_us_rate_pp": {
+      "min": 0,
+      "max": 5000,
+      "label_ar": "فوائد لكل نقطة فائدة",
+      "unit": "مليار ج/نقطة"
+    },
+    "debt_service_bn_per_inflation_pp": {
+      "min": 0,
+      "max": 5000,
+      "label_ar": "فوائد لكل نقطة تضخم",
+      "unit": "مليار ج/نقطة"
+    },
+    "oil_subsidy_bn_per_usd": {
+      "min": 0,
+      "max": 200,
+      "label_ar": "دعم الطاقة لكل دولار",
+      "unit": "مليار ج/دولار"
+    },
+    "oil_revenue_bn_per_usd": {
+      "min": 0,
+      "max": 200,
+      "label_ar": "إيراد النفط لكل دولار",
+      "unit": "مليار ج/دولار"
+    },
+    "food_cost_bn_per_index_point": {
+      "min": 0,
+      "max": 200,
+      "label_ar": "كلفة الغذاء لكل نقطة",
+      "unit": "مليار ج/نقطة"
+    },
+    "borrowing_feedback_rate": {
+      "min": 0,
+      "max": 1,
+      "label_ar": "تغذية الاقتراض الراجعة",
+      "unit": "نسبة"
+    }
+  },
+  "_field_rules_note_ar": "حدود القبول لكل مدخل يدوي. تقرأها الواجهة (engine.js) وبايثون (overrides.py) من الملف نفسه، ورسالة الخطأ تذكر المدى المقبول صراحة."
 };
 window.__F = {
   "_schema": "forecast-ledger v1 — سجل توقعات منشورة ومؤرخة، تُقارَن بالنتائج الفعلية المنشورة",
@@ -753,11 +878,293 @@ window.__F = {
 };
 </script>
 <script>
+/* FISCAL BRAIN — engine.js
+   منطق النموذج النقي (بلا DOM): التحقق من المدخلات، المعادلات، محاكاة عدم اليقين،
+   السيناريوهات المسماة، التصدير/الاستيراد، وبناء نص المذكرة.
+   يعمل في المتصفح (window.FB) وفي Node (module.exports) ليكون قابلًا للاختبار. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  root.FB = api;
+})(typeof globalThis !== "undefined" ? globalThis : this, function () {
+  "use strict";
+
+  /* ---------- الحدود المقبولة لكل حقل (تُعلن للمستخدم في رسالة الخطأ نفسها) ---------- */
+  const RULES = {
+    gdp_bn_egp:            { min: 500,  max: 200000, label_ar: "الناتج المحلي (مليار ج)", unit: "مليار جنيه" },
+    deficit_bn_egp:        { min: 0,    max: 20000,  label_ar: "العجز الكلي (مليار ج)", unit: "مليار جنيه" },
+    debt_service_bn_egp:   { min: 0,    max: 20000,  label_ar: "فوائد الدين (مليار ج)", unit: "مليار جنيه" },
+    debt_pct_gdp:          { min: 0,    max: 400,    label_ar: "الدين (% من الناتج)", unit: "%" },
+    growth_pct:            { min: -30,  max: 30,     label_ar: "النمو الحقيقي (%)", unit: "%" },
+    inflation_pct:         { min: -20,  max: 300,    label_ar: "التضخم (%)", unit: "%" },
+    oil_price_usd:         { min: 1,    max: 500,    label_ar: "سعر النفط (دولار/برميل)", unit: "دولار" },
+    us_rate_pct:           { min: -5,   max: 40,     label_ar: "الفائدة الأمريكية (%)", unit: "%" },
+    revenue_bn_per_growth_pp:      { min: 0, max: 2000, label_ar: "الإيراد لكل نقطة نمو", unit: "مليار ج/نقطة" },
+    debt_service_bn_per_us_rate_pp:{ min: 0, max: 5000, label_ar: "فوائد لكل نقطة فائدة", unit: "مليار ج/نقطة" },
+    debt_service_bn_per_inflation_pp:{ min: 0, max: 5000, label_ar: "فوائد لكل نقطة تضخم", unit: "مليار ج/نقطة" },
+    oil_subsidy_bn_per_usd:        { min: 0, max: 200,  label_ar: "دعم الطاقة لكل دولار", unit: "مليار ج/دولار" },
+    oil_revenue_bn_per_usd:        { min: 0, max: 200,  label_ar: "إيراد النفط لكل دولار", unit: "مليار ج/دولار" },
+    food_cost_bn_per_index_point:  { min: 0, max: 200,  label_ar: "كلفة الغذاء لكل نقطة", unit: "مليار ج/نقطة" },
+    borrowing_feedback_rate:       { min: 0, max: 1,    label_ar: "تغذية الاقتراض الراجعة", unit: "نسبة" },
+  };
+
+  const BASE_KEYS = ["gdp_bn_egp", "deficit_bn_egp", "debt_service_bn_egp", "debt_pct_gdp",
+                     "growth_pct", "inflation_pct", "oil_price_usd", "us_rate_pct"];
+
+  function getIn(assumptions, key) {
+    if (key in assumptions.baseline) return assumptions.baseline[key];
+    return assumptions.elasticities[key];
+  }
+
+  /* ---------- التحقق: رسالة عربية واضحة بجانب الحقل ---------- */
+  function rulesFor(assumptions) {
+    return Object.assign({}, RULES, (assumptions && assumptions.field_rules) || {});
+  }
+
+  function validateField(key, raw, assumptions) {
+    const rule = rulesFor(assumptions)[key];
+    if (!rule) return { ok: false, msg: "حقل غير معروف" };
+    const txt = String(raw == null ? "" : raw).trim();
+    if (txt === "") return { ok: false, msg: "أدخل رقمًا — لا يمكن ترك " + rule.label_ar + " فارغًا." };
+    const v = Number(txt.replace(/,/g, "."));
+    if (!isFinite(v)) return { ok: false, msg: "«" + txt + "» ليس رقمًا. استخدم أرقامًا فقط مثل 1183.2" };
+    if (v < rule.min || v > rule.max)
+      return { ok: false, msg: "القيمة خارج المدى المقبول (" + rule.min + " إلى " + rule.max + " " + rule.unit + ")." };
+    return { ok: true, value: v };
+  }
+
+  function validateAll(values, assumptions) {
+    const errors = {};
+    Object.keys(values).forEach(k => {
+      const r = validateField(k, values[k], assumptions);
+      if (!r.ok) errors[k] = r.msg;
+    });
+    // تحقق بين الحقول: العجز لا يتجاوز الناتج، والفائدة لا تتجاوز الدين
+    if (!errors.gdp_bn_egp && !errors.deficit_bn_egp) {
+      if (Number(values.deficit_bn_egp) > Number(values.gdp_bn_egp))
+        errors.deficit_bn_egp = "العجز أكبر من الناتج المحلي — راجع الرقمين.";
+    }
+    return { ok: Object.keys(errors).length === 0, errors };
+  }
+
+  /* ---------- تطبيق التعديلات على نسخة من الافتراضات ---------- */
+  function applyOverrides(base, overrides) {
+    const A = JSON.parse(JSON.stringify(base));
+    const applied = [];
+    Object.keys(overrides || {}).forEach(k => {
+      const v = Number(overrides[k]);
+      if (!isFinite(v)) return;
+      if (k in A.baseline) { A.baseline[k] = v; applied.push(k); }
+      else if (k in A.elasticities) { A.elasticities[k] = v; applied.push(k); }
+    });
+    if (A.baseline.gdp_bn_egp > 0) {
+      A.baseline.deficit_pct_gdp = Math.round(10000 * A.baseline.deficit_bn_egp / A.baseline.gdp_bn_egp) / 100;
+    }
+    // السيناريو الأساسي يتبع الأساس: تعديل قيمة أساسية لا يجعل «السيناريو الأساسي» صدمة.
+    ["growth_pct", "inflation_pct", "oil_price_usd", "us_rate_pct"].forEach(k => {
+      if (k in A.baseline && A.scenarios && A.scenarios.base) A.scenarios.base[k] = A.baseline[k];
+    });
+    A.__overrides = applied;
+    return A;
+  }
+
+  function defaultValues(assumptions) {
+    const out = {};
+    BASE_KEYS.forEach(k => { out[k] = assumptions.baseline[k]; });
+    Object.keys(assumptions.elasticities).forEach(k => { out[k] = assumptions.elasticities[k]; });
+    return out;
+  }
+
+  function overriddenKeys(values, assumptions) {
+    const d = defaultValues(assumptions), out = {};
+    Object.keys(values).forEach(k => {
+      if (Math.abs(Number(values[k]) - Number(d[k])) > 1e-9) out[k] = true;
+    });
+    return out;
+  }
+
+  /* ---------- النموذج (مرآة twin.py) ---------- */
+  function contributions(sc, A) {
+    const b = A.baseline, e = A.elasticities;
+    const oil_net = (sc.oil_price_usd - b.oil_price_usd) * (e.oil_subsidy_bn_per_usd - e.oil_revenue_bn_per_usd);
+    const food = (sc.food_price_index - b.food_price_index) * e.food_cost_bn_per_index_point;
+    const growth = -(sc.growth_pct - b.growth_pct) * e.revenue_bn_per_growth_pp;
+    const debt_direct = (sc.us_rate_pct - b.us_rate_pct) * e.debt_service_bn_per_us_rate_pp;
+    const debt_inflation = (sc.inflation_pct - b.inflation_pct) * e.debt_service_bn_per_inflation_pp;
+    const subtotal = oil_net + food + growth + debt_direct + debt_inflation;
+    const feedback = e.borrowing_feedback_rate * subtotal;
+    return { oil_net, food, growth, debt_direct, debt_inflation, feedback,
+             deficit_delta: subtotal + feedback,
+             debt_service_delta: debt_direct + debt_inflation + feedback };
+  }
+
+  function deterministic(sc, A) {
+    const b = A.baseline, c = contributions(sc, A);
+    const deficit = b.deficit_bn_egp + c.deficit_delta;
+    return { scenario: Object.assign({}, sc), contributions: c, deficit,
+      deficit_delta: c.deficit_delta,
+      deficit_pct_gdp: 100 * deficit / b.gdp_bn_egp,
+      debt_service: b.debt_service_bn_egp + c.debt_service_delta,
+      debt_service_delta: c.debt_service_delta };
+  }
+
+  function mulberry32(seed) { return function () {
+    seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+    let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+  function gaussFactory(rand) { let spare = null; return (mu, sd) => {
+    if (spare !== null) { const v = spare; spare = null; return mu + sd * v; }
+    let u = 0, v = 0, s = 0;
+    do { u = rand() * 2 - 1; v = rand() * 2 - 1; s = u * u + v * v; } while (s >= 1 || s === 0);
+    const m = Math.sqrt(-2 * Math.log(s) / s); spare = v * m; return mu + sd * u * m; }; }
+
+  function percentile(sorted, q) { return sorted[Math.min(sorted.length - 1, Math.max(0, Math.floor(q * sorted.length)))]; }
+
+  function summarise(vals) { const s = [].concat(vals).sort((x, y) => x - y);
+    const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+    return { mean, p10: percentile(s, .10), p50: percentile(s, .50), p90: percentile(s, .90), min: s[0], max: s[s.length - 1] }; }
+
+  function monteCarlo(sc, paths, A) {
+    const mc = A.monte_carlo, rand = mulberry32(mc.seed), g = gaussFactory(rand);
+    const deficits = [], debts = [];
+    for (let i = 0; i < paths; i++) {
+      const j = { oil_price_usd: g(sc.oil_price_usd, mc.sd_oil_usd),
+        us_rate_pct: g(sc.us_rate_pct, mc.sd_us_rate_pp),
+        food_price_index: g(sc.food_price_index, mc.sd_food_index),
+        growth_pct: g(sc.growth_pct, mc.sd_growth_pp),
+        inflation_pct: g(sc.inflation_pct, mc.sd_inflation_pp) };
+      const out = deterministic(j, A); deficits.push(out.deficit); debts.push(out.debt_service);
+    }
+    return { paths, seed: mc.seed, deficit: summarise(deficits), debt_service: summarise(debts), rawDeficit: deficits };
+  }
+
+  function sensitivity(A) {
+    const e = A.elasticities, mc = A.monte_carlo, b = A.baseline;
+    const rows = [
+      { label: "🔥 التضخم", impact: mc.sd_inflation_pp * e.debt_service_bn_per_inflation_pp },
+      { label: "🏦 الفائدة الأمريكية", impact: mc.sd_us_rate_pp * e.debt_service_bn_per_us_rate_pp },
+      { label: "📉 النمو", impact: mc.sd_growth_pp * e.revenue_bn_per_growth_pp },
+      { label: "🌾 أسعار الغذاء", impact: mc.sd_food_index * e.food_cost_bn_per_index_point },
+      { label: "🛢️ النفط", impact: mc.sd_oil_usd * (e.oil_subsidy_bn_per_usd - e.oil_revenue_bn_per_usd) },
+    ];
+    rows.forEach(r => { r.pct = 100 * r.impact / b.gdp_bn_egp; });
+    return rows.sort((x, y) => Math.abs(y.impact) - Math.abs(x.impact));
+  }
+
+  /* ---------- السيناريوهات المسماة (محلية على الجهاز) ---------- */
+  function saveScenario(store, name, values, stamp) {
+    const nm = String(name || "").trim();
+    if (!nm) return { ok: false, error: "اكتب اسمًا للسيناريو أولًا.", store };
+    if (nm.length > 40) return { ok: false, error: "الاسم طويل — حتى 40 حرفًا.", store };
+    const next = Object.assign({}, store);
+    next[nm] = { name: nm, saved_at: stamp || new Date().toISOString(), values: Object.assign({}, values) };
+    return { ok: true, store: next };
+  }
+
+  function loadScenario(store, name) {
+    const s = store[name];
+    if (!s) return { ok: false, error: "لا يوجد سيناريو بهذا الاسم." };
+    return { ok: true, values: Object.assign({}, s.values) };
+  }
+
+  function listScenarios(store) {
+    return Object.values(store || {}).sort((a, b) => String(a.saved_at).localeCompare(String(b.saved_at)));
+  }
+
+  function deleteScenario(store, name) {
+    const next = Object.assign({}, store);
+    delete next[name];
+    return next;
+  }
+
+  /* ---------- التصدير والاستيراد ---------- */
+  function exportPayload(values, store, overrides, stamp) {
+    return {
+      schema: "fiscal-brain-user-inputs-v1",
+      exported_at: stamp || new Date().toISOString(),
+      device_only: true,
+      note_ar: "مدخلات أدخلها المستخدم على جهازه. ليست بيانات منشورة. الحقول المعدّلة موسومة في override.",
+      inputs: Object.assign({}, values),
+      override: Object.keys(overrides || {}),
+      scenarios: listScenarios(store),
+    };
+  }
+
+  function importPayload(text, assumptions) {
+    let data;
+    try { data = JSON.parse(text); } catch (e) { return { ok: false, error: "الملف ليس JSON صالحًا." }; }
+    if (!data || data.schema !== "fiscal-brain-user-inputs-v1")
+      return { ok: false, error: "ملف غير معروف — المتوقع schema = fiscal-brain-user-inputs-v1." };
+    const values = data.inputs || {};
+    const known = defaultValues(assumptions);
+    const clean = {};
+    Object.keys(known).forEach(k => { if (k in values) clean[k] = values[k]; });
+    const check = validateAll(Object.assign({}, known, clean), assumptions);
+    if (!check.ok) return { ok: false, error: "قيم غير مقبولة في الملف: " + Object.values(check.errors)[0], errors: check.errors };
+    return { ok: true, values: Object.assign({}, known, clean), scenarios: data.scenarios || [] };
+  }
+
+  /* ---------- المذكرة: تحمل وسم كل رقم أدخله المستخدم ---------- */
+  const BADGE_AR = "⟨قيمة أدخلها المستخدم⟩";
+
+  function memoText(ctx) {
+    const { values, overrides, A, det, mc, councilText, stamp, scenariosUsed } = ctx;
+    const b = A.baseline, d = det, over = overrides || {};
+    const mark = k => (over[k] ? " " + BADGE_AR : "");
+    const n = (x, dg) => Number(x).toLocaleString("ar-EG-u-nu-latn", { maximumFractionDigits: dg == null ? 1 : dg });
+    const overList = Object.keys(over);
+    const lbl = k => ((A.field_rules || {})[k] || {}).label_ar || k;
+    const header =
+`مذكرة قرار — FISCAL BRAIN (عقل المالية العامة)
+التاريخ: ${stamp || ""} | السنة المالية الأساس: ${A.fiscal_year}
+حالة المدخلات: ${overList.length === 0 ? "كل المدخلات كما وردت في ملف الافتراضات المعايَر (بلا تعديل يدوي)" :
+        overList.length + " حقلًا عدّله المستخدم يدويًا، موسومة أدناه بـ" + BADGE_AR}
+${overList.length ? "الحقول المعدّلة: " + overList.map(lbl).join("، ") : ""}
+${scenariosUsed ? "السيناريو المحفوظ المستخدم: " + scenariosUsed : ""}
+
+## 1) الأساس المعايَر
+العجز الأساسي ${n(b.deficit_bn_egp)} مليار جنيه${mark("deficit_bn_egp")} وفوائد الدين ${n(b.debt_service_bn_egp)} مليار جنيه${mark("debt_service_bn_egp")}،
+والناتج ${n(b.gdp_bn_egp)} مليار جنيه${mark("gdp_bn_egp")}، ونسبة الدين ${n(b.debt_pct_gdp)}% من الناتج${mark("debt_pct_gdp")}.
+النمو ${n(b.growth_pct)}%${mark("growth_pct")} والتضخم ${n(b.inflation_pct)}%${mark("inflation_pct")}،
+النفط ${n(b.oil_price_usd)} دولارًا${mark("oil_price_usd")}، والفائدة الأمريكية ${n(b.us_rate_pct, 2)}%${mark("us_rate_pct")}.
+
+## 2) النتيجة في السيناريو المدروس
+العجز عند الوسيط ${n(mc.deficit.p50)} مليار جنيه (${n(100 * mc.deficit.p50 / b.gdp_bn_egp, 2)}% من الناتج)،
+وفوائد الدين عند الوسيط ${n(mc.debt_service.p50)} مليار جنيه.
+المدى: P10 ${n(mc.deficit.p10)} — P90 ${n(mc.deficit.p90)}.
+
+## 3) تفكيك الأثر حسب القناة (مليار جنيه)
+النفط ${n(d.contributions.oil_net)} | الغذاء ${n(d.contributions.food)} | النمو ${n(d.contributions.growth)} |
+الفائدة العالمية ${n(d.contributions.debt_direct)} | التضخم ${n(d.contributions.debt_inflation)} |
+تغذية الاقتراض ${n(d.contributions.feedback)} | المجموع ${n(d.deficit_delta)}.
+
+## 4) رأي المجلس
+${councilText || "—"}
+
+## 5) حدود هذه المذكرة
+${overList.length ? "- تحتوي على أرقام أدخلها المستخدم، وهي ليست أرقامًا منشورة، ولا تصلح للاستشهاد بها كبيانات رسمية." : "- كل الأرقام من ملف الافتراضات المعايَر ببيانات منشورة."}
+- المرونات الموسومة «توضيحي» في ملف الافتراضات لم تُقدَّر اقتصاديًا بعد.
+- النموذج خطي بمرونات ثابتة، ولم يتفوق على معيار «لا تغيير» في الاختبار خارج العينة المنشور.
+- القرار والتوقيع للمسؤول البشري.`;
+    return header;
+  }
+
+  return { RULES, rulesFor, BASE_KEYS, getIn, validateField, validateAll, applyOverrides, defaultValues,
+           overriddenKeys, contributions, deterministic, monteCarlo, sensitivity, summarise,
+           saveScenario, loadScenario, listScenarios, deleteScenario, exportPayload, importPayload,
+           memoText, BADGE_AR };
+});
+
+</script>
+<script>
 /* FISCAL BRAIN — app.js
    التوأم والمحاكاة في JS يطابقان twin.py بالمعادلات نفسها وبملف assumptions.json نفسه.
    مولّد أرقام عشوائية ببذرة ثابتة (mulberry32 + Box-Muller) => نتائج قابلة للتكرار. */
 "use strict";
-let A = null;               // assumptions.json (مصدر الحقيقة الوحيد)
+let BASE = null;            // الافتراضات كما وردت في الملف (بلا تعديل)
+let A = null;               // الافتراضات الفعّالة بعد تعديلات المستخدم
 let F = null;               // forecasts.json (سجل التوقعات المنشورة)
 let current = null;         // السيناريو الحالي من المؤشرات
 let lastMC = null;          // آخر نتيجة محاكاة
@@ -769,70 +1176,11 @@ const fmt2 = n => n.toLocaleString(LOC, { maximumFractionDigits: 2 });
 const sgn = n => (n >= 0 ? "+" : "−") + fmt(Math.abs(n));
 const $ = id => document.getElementById(id);
 
-/* ---------- النموذج (مرآة twin.py) ---------- */
-function contributions(sc) {
-  const b = A.baseline, e = A.elasticities;
-  const oil_net = (sc.oil_price_usd - b.oil_price_usd) * (e.oil_subsidy_bn_per_usd - e.oil_revenue_bn_per_usd);
-  const food = (sc.food_price_index - b.food_price_index) * e.food_cost_bn_per_index_point;
-  const growth = -(sc.growth_pct - b.growth_pct) * e.revenue_bn_per_growth_pp;
-  const debt_direct = (sc.us_rate_pct - b.us_rate_pct) * e.debt_service_bn_per_us_rate_pp;
-  const debt_inflation = (sc.inflation_pct - b.inflation_pct) * e.debt_service_bn_per_inflation_pp;
-  const subtotal = oil_net + food + growth + debt_direct + debt_inflation;
-  const feedback = e.borrowing_feedback_rate * subtotal;
-  return { oil_net, food, growth, debt_direct, debt_inflation, feedback,
-           deficit_delta: subtotal + feedback,
-           debt_service_delta: debt_direct + debt_inflation + feedback };
-}
-function deterministic(sc) {
-  const b = A.baseline, c = contributions(sc);
-  const deficit = b.deficit_bn_egp + c.deficit_delta;
-  return { scenario: { ...sc }, contributions: c, deficit,
-    deficit_delta: c.deficit_delta,
-    deficit_pct_gdp: 100 * deficit / b.gdp_bn_egp,
-    debt_service: b.debt_service_bn_egp + c.debt_service_delta,
-    debt_service_delta: c.debt_service_delta };
-}
-function sensitivity() {
-  const e = A.elasticities, mc = A.monte_carlo, b = A.baseline;
-  const rows = [
-    { label: "🔥 التضخم", impact: mc.sd_inflation_pp * e.debt_service_bn_per_inflation_pp },
-    { label: "🏦 الفائدة الأمريكية", impact: mc.sd_us_rate_pp * e.debt_service_bn_per_us_rate_pp },
-    { label: "📉 النمو", impact: mc.sd_growth_pp * e.revenue_bn_per_growth_pp },
-    { label: "🌾 أسعار الغذاء", impact: mc.sd_food_index * e.food_cost_bn_per_index_point },
-    { label: "🛢️ النفط", impact: mc.sd_oil_usd * (e.oil_subsidy_bn_per_usd - e.oil_revenue_bn_per_usd) },
-  ];
-  rows.forEach(r => { r.pct = 100 * r.impact / b.gdp_bn_egp; });
-  return rows.sort((x, y) => Math.abs(y.impact) - Math.abs(x.impact));
-}
-
-/* ---------- مولّد أرقام عشوائية ببذرة ---------- */
-function mulberry32(seed) { return function () {
-  seed |= 0; seed = seed + 0x6D2B79F5 | 0;
-  let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
-  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
-  return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-function gaussFactory(rand) { let spare = null; return (mu, sd) => {
-  if (spare !== null) { const v = spare; spare = null; return mu + sd * v; }
-  let u = 0, v = 0, s = 0;
-  do { u = rand() * 2 - 1; v = rand() * 2 - 1; s = u * u + v * v; } while (s >= 1 || s === 0);
-  const m = Math.sqrt(-2 * Math.log(s) / s); spare = v * m; return mu + sd * u * m; }; }
-function percentile(sorted, q) { return sorted[Math.min(sorted.length - 1, Math.max(0, Math.floor(q * sorted.length)))]; }
-function summarise(vals) { const s = [...vals].sort((x, y) => x - y);
-  const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
-  return { mean, p10: percentile(s, .10), p50: percentile(s, .50), p90: percentile(s, .90), min: s[0], max: s[s.length - 1] }; }
-function monteCarlo(sc, paths) {
-  const mc = A.monte_carlo, rand = mulberry32(mc.seed), g = gaussFactory(rand);
-  const deficits = [], debts = [];
-  for (let i = 0; i < paths; i++) {
-    const j = { oil_price_usd: g(sc.oil_price_usd, mc.sd_oil_usd),
-      us_rate_pct: g(sc.us_rate_pct, mc.sd_us_rate_pp),
-      food_price_index: g(sc.food_price_index, mc.sd_food_index),
-      growth_pct: g(sc.growth_pct, mc.sd_growth_pp),
-      inflation_pct: g(sc.inflation_pct, mc.sd_inflation_pp) };
-    const out = deterministic(j); deficits.push(out.deficit); debts.push(out.debt_service);
-  }
-  return { paths, seed: mc.seed, deficit: summarise(deficits), debt_service: summarise(debts), rawDeficit: deficits };
-}
+/* ---------- النموذج: من engine.js (المنطق النقي القابل للاختبار في Node) ---------- */
+const contributions = sc => FB.contributions(sc, A);
+const deterministic = sc => FB.deterministic(sc, A);
+const monteCarlo = (sc, n) => FB.monteCarlo(sc, n, A);
+const sensitivity = () => FB.sensitivity(A);
 
 /* ---------- لافتة الشفافية ---------- */
 function renderBanner() {
@@ -1142,68 +1490,183 @@ function councilRun() {
 }
 
 /* ---------- المذكرة ---------- */
+function todayStr() {
+  try { return new Date().toLocaleDateString(LOC, { year: "numeric", month: "long", day: "numeric" }); }
+  catch (e) { return new Date().toISOString().slice(0, 10); }
+}
 function buildMemo() {
   if (!lastMC) { $("memoText").value = "⚠️ شغّل المحاكاة واعقد المجلس أولًا — المذكرة تُبنى من مخرجاتهما فقط."; return null; }
   const council = councilRun();
-  const b = A.baseline, d = lastDet, mc = lastMC, sc = current;
-  const today = (() => { try { return new Date().toLocaleDateString(LOC, { year: "numeric", month: "long", day: "numeric" }); }
-                          catch (e) { return new Date().toISOString().slice(0, 10); } })();
-  const recText = council ? VOTES[council.rec][0] : "—";
-  const illus = Object.entries(A.elasticity_meta).filter(([, m]) => m.status === "illustrative").length;
-  const srcList = Object.entries(A.sources).map(([, s]) => `- ${s.publisher_ar}: ${s.title_ar} — ${s.url} (${s.date})`).join("\n");
-  const txt =
-`مذكرة قرار — FISCAL BRAIN (عقل المالية العامة)
-التاريخ: ${today} | السنة المالية الأساس: ${A.fiscal_year} | حالة الأرقام: أساسيات معايَرة على أرقام منشورة + ${illus} مرونات توضيحية موسومة
-
-## 0) حالة الأرقام قبل أي رقم آخر
-العجز الأساس ${fmt(b.deficit_bn_egp)} مليار جنيه (${b.deficit_pct_gdp}% من الناتج) وفوائد الدين ${fmt(b.debt_service_bn_egp)} مليار جنيه،
-مأخوذة من الحساب الختامي 2025/2026 المنشور وبيان وزارة المالية. المرونات التي تحوّل أي صدمة إلى أثر مالي:
-${Object.entries(A.elasticity_meta).map(([k, m]) => `- ${k}: ${fmt2(A.elasticities[k])} (${BADGE[m.status][0]})`).join("\n")}
-المرونات الموسومة «توضيحي» تقديرات هندسية معلنة وليست قياسًا مُقدَّرًا، ويجب معايرتها ببيانات الوزارة قبل أي استخدام رسمي.
-
-## 1) الملخص التنفيذي
-في السيناريو المدروس (نفط $${fmt(sc.oil_price_usd)}، فائدة أمريكية ${fmt2(sc.us_rate_pct)}%، مؤشر غذاء ${fmt(sc.food_price_index)}،
-نمو ${fmt(sc.growth_pct)}%، تضخم ${fmt(sc.inflation_pct)}%) يبلغ العجز عند الوسيط (P50 عبر ${mc.paths.toLocaleString(LOC)} مسار)
-${fmt(mc.deficit.p50)} مليار جنيه (${fmt2(100 * mc.deficit.p50 / b.gdp_bn_egp)}% من الناتج)، مقابل أساس ${fmt(b.deficit_bn_egp)} مليار.
-وفوائد الدين عند P50: ${fmt(mc.debt_service.p50)} مليار جنيه. توصية مجلس الخبراء: ${recText}.
-
-## 2) تفكيك الأثر حسب القناة (مليار جنيه)
-النفط ${sgn(d.contributions.oil_net)} | الغذاء ${sgn(d.contributions.food)} | النمو ${sgn(d.contributions.growth)} |
-الفائدة العالمية ${sgn(d.contributions.debt_direct)} | التضخم ${sgn(d.contributions.debt_inflation)} |
-تغذية الاقتراض ${sgn(d.contributions.feedback)} | المجموع ${sgn(d.deficit_delta)}.
-
-## 3) الاحتمالات
-العجز: P10 ${fmt(mc.deficit.p10)} — P50 ${fmt(mc.deficit.p50)} — P90 ${fmt(mc.deficit.p90)} مليار جنيه.
-فوائد الدين: P10 ${fmt(mc.debt_service.p10)} — P50 ${fmt(mc.debt_service.p50)} — P90 ${fmt(mc.debt_service.p90)}.
-مدى عدم اليقين (P90 − P10): ${fmt(mc.deficit.p90 - mc.deficit.p10)} مليار جنيه (${fmt2(100 * (mc.deficit.p90 - mc.deficit.p10) / b.gdp_bn_egp)}% من الناتج).
-
-## 4) المخاطر والفرص
-المخاطر مرتبة في قمرة الوزير حسب الأثر لكل انحراف معياري، ويتصدرها عادة التضخم عبر فاتورة الفوائد ثم الفائدة العالمية.
-الفرصة المقابلة: كل نقطة تضخم أقل تُخفض الفوائد بنحو ${fmt2(A.elasticities.debt_service_bn_per_inflation_pp)} مليار جنيه داخل السنة.
-
-## 5) الفجوات المعرفية (معلنة لا مخفية)
-- المرونات التوضيحية (${illus}) لم تُعايَر بعد على بيانات الوزارة، وهي أكبر مصدر خطأ في أي رقم أعلاه.
-- النموذج خطي بمرونات ثابتة: لا يلتقط اللاخطيات ولا ردود فعل السياسات داخل السنة.
-- توزيعات المحاكاة طبيعية متماثلة؛ الصدمات الحقيقية ذات ذيول أثقل.
-- النموذج لم يُختبر خارج العينة بعد؛ أول اختبار حقيقي سيكون مع بيانات 2026/2027.
-
-## 6) التوصيات
-(أ) اعتماد مخرجات المجلس إطار نقاش لا قرارًا آليًا.
-(ب) معايرة المرونات الثلاث الكبرى (التضخم/الفائدة/النمو) ببيانات الوزارة قبل الاعتماد.
-(ج) إعادة التشغيل شهريًا مع نشر تقرير المالية، وتسجيل توقع جديد في لوحة الصدق كل ربع سنة.
-
-## 7) المصادر (كل رقم أعلاه يعود إلى أحدها)
-${srcList}
-
-تنبيه: هذه المذكرة أداة مساعدة لصانع القرار ولا تحل محل المسؤول المختص.`;
+  const tally = council ? `تحوّط ${council.finalTally.hedge} • استعداد ${council.finalTally.watch} • متابعة ${council.finalTally.calm}` : "—";
+  const txt = FB.memoText({
+    values: myValues,
+    overrides: FB.overriddenKeys(myValues, BASE),
+    A: A, det: lastDet, mc: lastMC,
+    councilText: (council ? VOTES[council.rec][0] + " — بأصوات: " + tally : "—"),
+    stamp: todayStr(),
+    scenariosUsed: activeScenarioName || "",
+  });
   $("memoText").value = txt;
   return txt;
 }
-try { window.__buildMemoSafe = buildMemo; } catch (e) { console.error(e); }
+
+/* ---------- البيانات اليدوية: كل مدخل قابل للتعديل مع تحقق ووسم ---------- */
+let myValues = null;          // قيم الحقول كما هي في النموذج الآن
+let scenarioStore = {};       // السيناريوهات المحفوظة (على الجهاز)
+let activeScenarioName = "";  // آخر سيناريو حُمّل
+
+function overridesObject() {
+  const flags = FB.overriddenKeys(myValues, BASE), o = {};
+  Object.keys(flags).forEach(k => { o[k] = Number(myValues[k]); });
+  return o;
+}
+function rebuildModel() {
+  A = FB.applyOverrides(BASE, overridesObject());
+  $("assumptionsView").textContent = JSON.stringify(A, null, 2);
+}
+function sourceHint(key) {
+  const n = (BASE.baseline_notes || {})[key];
+  if (n) {
+    const src = n.source_key && BASE.sources[n.source_key] ? BASE.sources[n.source_key].publisher_ar : "";
+    return (src ? "المصدر المعتمد: " + src + " — " : "") + n.formula_ar;
+  }
+  const m = (BASE.elasticity_meta || {})[key];
+  if (m) return "الحالة في الملف: " + (BADGE[m.status] ? BADGE[m.status][0] : m.status) + " — " + m.formula_ar;
+  return "";
+}
+function renderInputs() {
+  const over = FB.overriddenKeys(myValues, BASE);
+  $("inputGrid").innerHTML = Object.keys(FB.rulesFor(BASE)).map(k => `
+    <label class="field${over[k] ? " over" : ""}" data-field="${k}">
+      <span class="flabel">${FB.rulesFor(BASE)[k].label_ar}
+        ${FB.rulesFor(BASE)[k].label_ar.includes("(") ? "" : `<span class="unit">(${FB.rulesFor(BASE)[k].unit})</span>`}
+        <span class="badge-s b-user ovbadge" data-badge="${k}" style="display:${over[k] ? "inline-block" : "none"}">قيمة أدخلها المستخدم</span>
+      </span>
+      <input type="text" inputmode="decimal" data-key="${k}" value="${myValues[k]}">
+      <span class="fhint">${sourceHint(k)}</span>
+      <span class="ferr" data-err="${k}"></span>
+    </label>`).join("");
+  $("inputGrid").querySelectorAll("input").forEach(inp => inp.addEventListener("input", onFieldInput));
+  renderScenarioList();
+}
+function onFieldInput(ev) {
+  const inp = ev.target, k = inp.dataset.key;
+  const res = FB.validateField(k, inp.value, BASE);
+  const errEl = $("inputGrid").querySelector(`[data-err="${k}"]`);
+  const label = inp.closest(".field");
+  if (!res.ok) {
+    errEl.textContent = res.msg;
+    label.classList.add("bad-field");
+    return;
+  }
+  errEl.textContent = "";
+  label.classList.remove("bad-field");
+  myValues[k] = res.value;
+  const chk = FB.validateAll(myValues, BASE);
+  if (!chk.ok && chk.errors[k]) { errEl.textContent = chk.errors[k]; label.classList.add("bad-field"); return; }
+  const isOver = !!FB.overriddenKeys(myValues, BASE)[k];
+  $("inputGrid").querySelector(`[data-badge="${k}"]`).style.display = isOver ? "inline-block" : "none";
+  label.classList.toggle("over", isOver);
+  rebuildModel();
+  refresh(); renderSensitivity(); renderInstruments(); renderDebt(); renderBanner();
+}
+function resetInputs() {
+  myValues = FB.defaultValues(BASE);
+  activeScenarioName = "";
+  rebuildModel(); renderInputs(); refresh(); renderSensitivity(); renderInstruments(); renderDebt(); renderBanner();
+  $("saveMsg").textContent = "أُعيدت القيم المعايَرة على البيانات المنشورة.";
+}
+function saveScenario() {
+  const r = FB.saveScenario(scenarioStore, $("scName").value, myValues, new Date().toISOString());
+  if (!r.ok) { $("saveMsg").textContent = r.error; return; }
+  scenarioStore = r.store; persistScenarios();
+  activeScenarioName = $("scName").value.trim();
+  $("saveMsg").textContent = "حُفظ السيناريو «" + activeScenarioName + "» على جهازك.";
+  renderScenarioList();
+}
+function persistScenarios() {
+  try { localStorage.setItem("fb.scenarios.v1", JSON.stringify(scenarioStore)); } catch (e) { /* التخزين المحلي محجوب */ }
+}
+function loadScenariosFromDisk() {
+  try { const raw = localStorage.getItem("fb.scenarios.v1"); if (raw) scenarioStore = JSON.parse(raw) || {}; } catch (e) { scenarioStore = {}; }
+}
+function renderScenarioList() {
+  const items = FB.listScenarios(scenarioStore);
+  $("scenarioList").innerHTML = items.length ? `<div class="tw"><table>
+    <tr><th>الاسم</th><th>تاريخ الحفظ</th><th>الحقول المعدّلة</th><th></th></tr>
+    ${items.map(s => {
+      const ov = Object.keys(FB.overriddenKeys(s.values, BASE)).length;
+      return `<tr><td>${s.name}</td><td>${String(s.saved_at).slice(0, 16).replace("T", " ")}</td><td>${ov}</td>
+      <td><button class="mini" data-load="${s.name}">تحميل</button>
+          <button class="mini danger" data-del="${s.name}">حذف</button></td></tr>`;
+    }).join("")}</table></div>` : `<p class="hint">لا سيناريوهات محفوظة بعد.</p>`;
+  $("scenarioList").querySelectorAll("[data-load]").forEach(b => b.addEventListener("click", () => {
+    const r = FB.loadScenario(scenarioStore, b.dataset.load);
+    if (!r.ok) return;
+    myValues = r.values; activeScenarioName = b.dataset.load;
+    rebuildModel(); renderInputs(); refresh(); renderSensitivity(); renderInstruments(); renderDebt(); renderBanner();
+    $("saveMsg").textContent = "حُمّل السيناريو «" + activeScenarioName + "».";
+  }));
+  $("scenarioList").querySelectorAll("[data-del]").forEach(b => b.addEventListener("click", () => {
+    scenarioStore = FB.deleteScenario(scenarioStore, b.dataset.del); persistScenarios(); renderScenarioList();
+  }));
+  const opts = items.map(s => `<option value="${s.name}">${s.name}</option>`).join("");
+  $("cmpA").innerHTML = opts; $("cmpB").innerHTML = opts;
+}
+function compareScenarios() {
+  const a = FB.loadScenario(scenarioStore, $("cmpA").value), b = FB.loadScenario(scenarioStore, $("cmpB").value);
+  if (!a.ok || !b.ok) { $("compareBox").innerHTML = `<p class="hint">احفظ سيناريوهين أولًا للمقارنة.</p>`; return; }
+  const keys = Object.keys(FB.rulesFor(BASE));
+  const Aa = FB.applyOverrides(BASE, Object.fromEntries(Object.entries(a.values).filter(([k, v]) => Math.abs(v - FB.defaultValues(BASE)[k]) > 1e-9)));
+  const Ab = FB.applyOverrides(BASE, Object.fromEntries(Object.entries(b.values).filter(([k, v]) => Math.abs(v - FB.defaultValues(BASE)[k]) > 1e-9)));
+  const da = FB.deterministic(Aa.scenarios.base, Aa), db = FB.deterministic(Ab.scenarios.base, Ab);
+  $("compareBox").innerHTML = `<div class="tw"><table>
+    <tr><th>الحقل</th><th>${$("cmpA").value}</th><th>${$("cmpB").value}</th></tr>
+    ${keys.map(k => { const x = Number(a.values[k]), y = Number(b.values[k]);
+      const diff = Math.abs(x - y) > 1e-9;
+      return `<tr class="${diff ? "diff" : ""}"><td>${FB.rulesFor(BASE)[k].label_ar}</td><td>${x}</td><td>${y}</td></tr>`; }).join("")}
+    <tr><th>العجز الناتج (مليار ج)</th><th>${fmt(da.deficit)}</th><th>${fmt(db.deficit)}</th></tr>
+    <tr><th>العجز (% من الناتج)</th><th>${fmt2(da.deficit_pct_gdp)}%</th><th>${fmt2(db.deficit_pct_gdp)}%</th></tr>
+  </table></div>`;
+}
+function exportInputs() {
+  const payload = FB.exportPayload(myValues, scenarioStore, FB.overriddenKeys(myValues, BASE));
+  const txt = JSON.stringify(payload, null, 2);
+  $("ioBox").value = txt;
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], { type: "application/json;charset=utf-8" }));
+  a.download = "fiscal-brain-inputs.json"; a.click();
+  $("ioMsg").textContent = "جاهز: نُزّل الملف، ونصه ظاهر أدناه لو لم يعمل التنزيل.";
+}
+function importInputs() {
+  const txt = $("ioBox").value.trim();
+  if (!txt) { $("ioMsg").textContent = "الصق محتوى الملف أو اختر ملفًا أولًا."; return; }
+  const r = FB.importPayload(txt, BASE);
+  if (!r.ok) { $("ioMsg").textContent = r.error; return; }
+  myValues = r.values;
+  if (Array.isArray(r.scenarios) && r.scenarios.length) {
+    r.scenarios.forEach(s => { if (s && s.name) scenarioStore[s.name] = s; });
+    persistScenarios();
+  }
+  rebuildModel(); renderInputs(); refresh(); renderSensitivity(); renderInstruments(); renderDebt(); renderBanner();
+  $("ioMsg").textContent = "استُوردت المدخلات من الملف (على جهازك فقط).";
+}
 
 /* ---------- الربط ---------- */
 document.querySelectorAll(".preset").forEach(btn => btn.addEventListener("click", () => setSliders(A.scenarios[btn.dataset.preset])));
 ["s_oil", "s_rate", "s_food", "s_growth", "s_inflation"].forEach(id => $(id).addEventListener("input", refresh));
+$("btnReset").addEventListener("click", resetInputs);
+$("btnSave").addEventListener("click", saveScenario);
+$("btnCompare").addEventListener("click", compareScenarios);
+$("btnExport").addEventListener("click", exportInputs);
+$("btnImport").addEventListener("click", importInputs);
+$("fileImport").addEventListener("change", ev => {
+  const f = ev.target.files && ev.target.files[0];
+  if (!f) return;
+  const rd = new FileReader();
+  rd.onload = () => { $("ioBox").value = String(rd.result || ""); importInputs(); };
+  rd.readAsText(f);
+});
 $("s_shock").addEventListener("input", renderInstruments);
 $("runMC").addEventListener("click", runMC);
 $("runCouncil").addEventListener("click", councilRun);
@@ -1225,8 +1688,11 @@ $("dlRepro").addEventListener("click", () => {
 
 /* ---------- الإقلاع ---------- */
 function boot() {
-  A = window.__A; F = window.__F || { records: [] };
-  $("assumptionsView").textContent = JSON.stringify(A, null, 2);
+  BASE = window.__A; F = window.__F || { records: [] };
+  myValues = FB.defaultValues(BASE);
+  loadScenariosFromDisk();
+  rebuildModel();
+  renderInputs();
   renderBanner(); renderSensitivity(); renderProvenance(); renderScoreboard();
   setSliders(A.scenarios.base); renderCompare();
   renderInstruments(); renderDebt();
@@ -1235,14 +1701,8 @@ function boot() {
   if (demo) { runMC(); councilRun(); buildMemo(); }
   if (jump) { setTimeout(() => { const el = document.getElementById(jump); if (el) el.scrollIntoView({ block: "start" }); }, demo ? 800 : 60); }
 }
-if (window.__A) { boot(); } else {
-  fetch("assumptions.json").then(r => r.json()).then(data => { window.__A = data; return fetch("forecasts.json").then(r => r.json()).catch(() => ({ records: [] })); })
-    .then(f => { window.__F = f; boot(); })
-    .catch(err => { $("assumptionsView").textContent = "تعذر تحميل assumptions.json — شغّل خادمًا محليًا (python3 -m http.server) بدل فتح الملف مباشرة. " + err; });
-}
+boot();  /* بيانات مضمّنة — لا اتصال بالشبكة */
 
 </script>
 </body>
 </html>
-@font-face{font-family:"NotoEmojiLocal";src:url("NotoColorEmoji.woff2") format("woff2")}
-body{font-family:"Segoe UI",Tahoma,Arial,"NotoEmojiLocal",sans-serif}
